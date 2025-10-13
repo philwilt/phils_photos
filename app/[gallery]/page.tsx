@@ -3,7 +3,9 @@ import Gallery from "../src/Gallery";
 import patagonia from "./patagonia/patagonia.json";
 import yakima from "./yakima/yakima.json";
 
-export default function Page() {
+// export default function Page() {
+
+const Page: React.FC = () => {
   const galleries: Gallery[] = [
     { galleryItems: yakima.images, title: yakima.title },
     { galleryItems: patagonia.images, title: patagonia.title },
@@ -24,4 +26,6 @@ export default function Page() {
       </div>
     </div>
   );
-}
+};
+
+export default Page;
