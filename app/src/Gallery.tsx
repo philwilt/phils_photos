@@ -1,19 +1,22 @@
-import React from 'react';
-import GalleryItem from '../src/GalleryItem';
+import React from "react";
+import { GalleryItem } from "../src/GalleryItem";
 
-export default function Gallery({
-  galleryItems,
-}: Readonly<{
-  galleryItems: object[];
-}>) {
-  return (
-    <>
-      <div className="gallery">
-        { galleryItems.forEach((galleryItem: object[]) => {
-          return (<GalleryItem src={galleryItem.src} />);
-        })
-      }
-      </div>
-    </>
-  );
+export interface Gallery {
+  galleryItems: GalleryItem[];
+  title: string;
 }
+
+export const Gallery: React.FC<{
+  galleryItems: GalleryItem[];
+}> = ({ galleryItems }) => {
+  console.log(galleryItems);
+  return (
+    <div className="gallery">
+      {galleryItems.map(({ src, caption }, index) => (
+        <GalleryItem src={src} caption={caption} key={index} />
+      ))}
+    </div>
+  );
+};
+
+export default Gallery;

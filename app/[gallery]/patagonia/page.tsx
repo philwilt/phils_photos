@@ -1,3 +1,3 @@
 export default async function () {
-	return (<h1>Patagonia</h1>);
-};
+  return <h1>Patagonia 123</h1>;
+}
