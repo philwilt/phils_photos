@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
-import { Roboto } from "next/font/google";
+import { Inconsolata } from "next/font/google";
 import "./globals.css";
 
-const robotoSans = Roboto({
-  variable: "--font-roboto-sans",
+const inconsolata = Inconsolata({
+  variable: "--font-inconsolata-sans",
+  weight: "400",
   subsets: ["latin"],
 });
 
@@ -18,12 +19,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body
-        className={`${robotoSans.variable} antialiased`}
-      >
-        {children}
-      </body>
+    <html lang="en" className={`${inconsolata.className} antialiased`}>
+      <body>{children}</body>
     </html>
   );
 }
