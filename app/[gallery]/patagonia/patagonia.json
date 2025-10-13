@@ -1,8 +1,8 @@
 {
   "title": "Patagonia",
   "images": [
-    { "caption": "patagonia", "src": "/patagonia/ARTSHOW-3.jpg" },
-    { "caption": "patagonia", "src": "/patagonia/ARTSHOW-4.jpg" },
-    { "caption": "patagonia", "src": "/patagonia/ARTSHOW-5.jpg" }
+    { "caption": "Torres del Paine", "src": "/patagonia/ARTSHOW-3.jpg" },
+    { "caption": "Estancia libations", "src": "/patagonia/ARTSHOW-4.jpg" },
+    { "caption": "Patagonian Gaucho", "src": "/patagonia/ARTSHOW-5.jpg" }
   ]
 }

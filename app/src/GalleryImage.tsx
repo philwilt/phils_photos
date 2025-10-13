@@ -10,7 +10,7 @@ export const GalleryImage: React.FC<{
   return (
     <div className="gallery__item__image">
       <Image
-        className="rounded-md"
+        className="rounded-md object-contain h-48 w-96"
         src={src}
         alt="Plentiphil logo"
         width={180}

@@ -7,5 +7,12 @@ export interface GalleryCaption {
 export const GalleryCaption: React.FC<{
   caption: string;
 }> = ({ caption }) => {
-  return <div className="gallery)__item__caption">{caption}</div>;
+  return (
+    <p
+      className="gallery__item__caption text-sm text-center text-neutral-400
+"
+    >
+      {caption}
+    </p>
+  );
 };
