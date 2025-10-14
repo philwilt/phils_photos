@@ -9,7 +9,7 @@ const inconsolata = Inconsolata({
 });
 
 export const metadata: Metadata = {
-  title: "Plentiphil Photos",
+  title: "Phil Takes Photos",
   description: "Photography Portfolio for Phil Wilt",
 };
 

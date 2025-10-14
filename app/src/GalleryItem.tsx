@@ -12,7 +12,7 @@ export const GalleryItem: React.FC<{
   caption: string;
 }> = ({ src, caption }) => {
   return (
-    <div className="bg-white dark:bg-neutral-100 gallery__item rounded-md p-4 shadow-lg shadow-black-500/10">
+    <div className="gallery__item rounded-md p-4 shadow-lg shadow-black-500/10">
       <GalleryImage src={src} />
       <GalleryCaption caption={caption} />
     </div>

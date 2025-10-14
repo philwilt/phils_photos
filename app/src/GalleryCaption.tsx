@@ -8,10 +8,7 @@ export const GalleryCaption: React.FC<{
   caption: string;
 }> = ({ caption }) => {
   return (
-    <p
-      className="gallery__item__caption text-sm text-center text-neutral-400
-"
-    >
+    <p className="gallery__item__caption text-sm text-center dark:text-background mt-2">
       {caption}
     </p>
   );
