@@ -15,7 +15,7 @@ const Page: React.FC = () => {
       <h1 className="text-xl font-extrabold flex flex-row justify-center">
         Galleries
       </h1>
-      <div className="flex flex-row gap-5 p-15 md:flex-col md:gap-8 ">
+      <div className="flex flex-col gap-5 p-15 md:gap-8 h-auto grid-flow-col md:grid-flow-row">
         {galleries.map((gallery, index) => (
           <Gallery
             galleryItems={gallery.galleryItems}
