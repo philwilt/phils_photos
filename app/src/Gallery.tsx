@@ -18,7 +18,7 @@ export const Gallery: React.FC<{
           {title}
         </h2>
         {link && (
-          <p className="text-xs text-center flex flex-row justify-evenly text-neutral-600">
+          <p className="text-xs text-center flex flex-row justify-evenly text-neutral-600 underline decoration-dotted underline-offset-4 decoration-2">
             (click for more...)
           </p>
         )}

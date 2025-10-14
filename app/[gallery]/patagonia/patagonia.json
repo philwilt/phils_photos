@@ -1,8 +1,19 @@
 {
   "title": "Patagonia",
   "images": [
-    { "caption": "Torres del Paine", "src": "/patagonia/ARTSHOW-3.jpg" },
-    { "caption": "Estancia libations", "src": "/patagonia/ARTSHOW-4.jpg" },
-    { "caption": "Patagonian Gaucho", "src": "/patagonia/ARTSHOW-5.jpg" }
+    {
+      "caption": {
+        "short": "Torres del Paine"
+      },
+      "src": "/patagonia/ARTSHOW-3.jpg"
+    },
+    {
+      "caption": { "short": "Estancia libations" },
+      "src": "/patagonia/ARTSHOW-4.jpg"
+    },
+    {
+      "caption": { "short": "Patagonian Gaucho" },
+      "src": "/patagonia/ARTSHOW-5.jpg"
+    }
   ]
 }

@@ -1,5 +1,7 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
+import Logo from "../../../public/philtakesphotos-logo.png";
 import Gallery from "../../src/Gallery";
 import patagonia from "../patagonia/patagonia.json";
 
@@ -11,7 +13,16 @@ const Page: React.FC = () => {
 
   return (
     <div className="mt-10">
-      <Link href="/galleries">
+      <Link
+        href="/"
+        className="text-3xl font-large flex flex-row content-center ml-3 justify-center"
+      >
+        <Image src={Logo} alt="Phil takes photos logo" width={36} height={36} />
+      </Link>
+      <Link
+        href="/galleries"
+        className="underline decoration-dotted underline-offset-8"
+      >
         <h1 className="text-3xl font-large flex flex-row mt-6 font-extrabold justify-center">
           Galleries
         </h1>

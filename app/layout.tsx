@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inconsolata } from "next/font/google";
-import "./globals.css";
 import Image from "next/image";
+import "./globals.css";
 
 const inconsolata = Inconsolata({
   variable: "--font-inconsolata-sans",
