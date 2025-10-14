@@ -10,11 +10,12 @@ export interface GalleryItem {
 export const GalleryItem: React.FC<{
   src: string;
   caption: Caption;
-}> = ({ src, caption }) => {
+  link?: boolean;
+}> = ({ src, caption, link }) => {
   return (
     <div className="gallery__item rounded-md p-4 shadow-lg shadow-black-500/10">
       <GalleryImage src={src} />
-      <GalleryCaption caption={caption} />
+      <GalleryCaption caption={caption} link={link} />
     </div>
   );
 };

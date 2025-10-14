@@ -24,7 +24,7 @@ export const Gallery: React.FC<{
         )}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 p-5">
           {galleryItems.map(({ src, caption }, index) => (
-            <GalleryItem src={src} caption={caption} key={index} />
+            <GalleryItem src={src} caption={caption} key={index} link={link} />
           ))}
         </div>
       </div>
