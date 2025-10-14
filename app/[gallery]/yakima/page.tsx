@@ -15,7 +15,7 @@ const Page: React.FC = () => {
     <div className="mt-10">
       <Link
         href="/"
-        className="text-3xl font-large flex flex-row content-center ml-3 justify-center"
+        className="text-3xl font-large flex flex-row content-center justify-center"
       >
         <Image src={Logo} alt="Phil takes photos logo" width={36} height={36} />
       </Link>
